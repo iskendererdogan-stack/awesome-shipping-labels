@@ -30,6 +30,7 @@ View, convert and send ZPL, EPL, TSPL and other label printer languages.
 - [Zebra Browser Print](https://www.zebra.com/us/en/support-downloads/software/printer-software/browser-print.html) - Free Zebra app and JavaScript library that let a web page send ZPL to a local or network Zebra printer.
 - [QZ Tray](https://qz.io) - Desktop app and JavaScript API that send raw ZPL, EPL and other printer commands from a browser to a connected printer. Open source (LGPL-2.1), Java.
 - [Zebra Printer Setup Utilities](https://www.zebra.com/us/en/software/printer-software/zebra-setup-utility.html) - Free Windows tool from Zebra for configuring Zebra printers and sending commands, files, fonts and graphics to them.
+- [Labelixa](https://labelixa.com/tools/zpl-preview) - Renders and validates ZPL, EPL, TSPL and CPCL labels as PNG or PDF in the browser or over an HTTP API. The API works without a key or sign-up up to 5,000 labels a month at 3 requests a second; higher quotas and printing to local printers are paid.
 
 ## Label Design Tools
 
